@@ -37,7 +37,7 @@ export function Hero() {
                 <span className="text-gradient-neon">Gokkulnath S</span>
               </h1>
               <p className="text-xl md:text-2xl text-slate-300 font-medium">
-                Software Engineer | Backend Developer <br className="hidden sm:block"/>
+                Software Engineer | Software Developer <br className="hidden sm:block"/>
                 <span className="text-slate-400 text-lg md:text-xl">Computer Science Student</span>
               </p>
             </div>
@@ -125,7 +125,7 @@ export function Hero() {
                   <div className="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-slate-950/50 border border-white/5 text-left font-mono text-xs text-slate-400">
                     <p><span className="text-pink-400">const</span> <span className="text-blue-400">developer</span> = {'{'}</p>
                     <p className="pl-4">name: <span className="text-amber-300">'Gokkulnath'</span>,</p>
-                    <p className="pl-4">passion: <span className="text-amber-300">'Backend'</span></p>
+                    <p className="pl-4">passion: <span className="text-amber-300">'developer'</span></p>
                     <p>{'}'};</p>
                   </div>
                 </div>
