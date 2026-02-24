@@ -29,12 +29,7 @@ export function About() {
               Passionate about building scalable systems.
             </h3>
             <div className="space-y-4 text-slate-300 leading-relaxed text-lg">
-              <p>
-                I am a dedicated Computer Science student and Software Engineer with a strong 
-                focus on backend development. My journey started with a curiosity for how data 
-                moves across the internet, leading me to dive deep into server-side architectures, 
-                APIs, and databases.
-              </p>
+              <p>Final-year Computer Science and Engineering student with a strong foundation in Java, Python, HTML, CSS, and JavaScript, along with hands-on experience in backend development and database management using MySQL and MongoDB. Passionate about building efficient, scalable, and user-focused software solutions. Experienced in developing optimization systems and web applications through academic projects and internship experience.</p>
               <p>
                 I thrive in environments where I can solve complex logical problems and optimize 
                 performance. Whether it's architecting a new microservice, designing an efficient 
