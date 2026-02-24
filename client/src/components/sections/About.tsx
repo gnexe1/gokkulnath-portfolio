@@ -48,7 +48,7 @@ export function About() {
               { 
                 icon: <Database className="w-8 h-8 text-indigo-400" />, 
                 title: "Data Management", 
-                desc: "Proficient in SQL (PostgreSQL) and NoSQL (MongoDB)." 
+                desc: "Proficient in SQL (MySQL) and NoSQL (MongoDB)." 
               },
               { 
                 icon: <Code2 className="w-8 h-8 text-cyan-400" />, 
