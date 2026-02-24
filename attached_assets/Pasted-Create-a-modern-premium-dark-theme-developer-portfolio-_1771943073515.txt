@@ -1,0 +1,101 @@
+Create a modern, premium dark-theme developer portfolio website using React, Tailwind CSS, and Framer Motion animations.
+
+Design Style:
+- Main background: #020617 (rich black)
+- Secondary background: #0F172A (dark slate)
+- Card background: #111827
+- Text primary: #E5E7EB
+- Text secondary: #94A3B8
+- Borders: #1F2937
+
+Neon Gradient Accent (use sparingly and professionally):
+Primary neon gradient:
+- from: #3B82F6 (blue)
+- via: #6366F1 (indigo)
+- to: #06B6D4 (cyan)
+
+Use neon gradient ONLY for:
+- Name highlight in hero section
+- Important buttons (Contact Me, View Projects)
+- Section underline accents
+- Hover borders
+- Small decorative glow elements
+
+DO NOT use neon gradient for:
+- Full backgrounds
+- Large text blocks
+- Card backgrounds
+
+Navbar:
+- Background: #020617
+- Logo: </> Gokkulnath.dev
+- Menu: About, Skills, Projects, Education, Contact
+- Contact Me button with neon gradient background
+- Smooth scroll
+
+Hero Section:
+- Badge: Available for Entry-Level Opportunities
+- Heading:
+  Hi, I'm
+  Gokkulnath S (apply neon gradient to name text only)
+- Subtitle:
+  Software Engineer | Backend Developer | Computer Science Student
+- Social icons with neon hover effect
+- Location: Chennai, Tamil Nadu, India
+
+- Right side glass card:
+  Background: #111827
+  Border gradient: blue → indigo → cyan
+  Initials: GS
+  Subtle neon glow around card
+
+About Section:
+- Card background: #111827
+- Neon gradient underline below section title
+- Subtle hover glow
+
+Skills Section:
+- Skill pills with border color: #1F2937
+- On hover:
+  border becomes neon gradient
+  subtle glow effect
+
+Projects Section:
+- Project cards:
+  Background: #111827
+  Border: #1F2937
+  Hover:
+    neon gradient border
+    soft glow
+
+Experience, Education, Contact Sections:
+- Same professional card design
+- Neon accent underline for section headings
+
+Buttons:
+Primary button:
+- Background gradient:
+  from #3B82F6 via #6366F1 to #06B6D4
+- Hover:
+  brighter glow
+  slight scale animation
+
+Animations:
+- Smooth scroll
+- Fade-in animations
+- Floating neon glow elements in hero section
+- Professional motion only
+
+Technical Requirements:
+- React
+- Tailwind CSS
+- Framer Motion
+- Fully responsive
+- Clean component structure
+
+Typography:
+- Font: Inter
+- Professional spacing
+
+Goal:
+Create a premium developer portfolio that is professional and recruiter-friendly, with controlled neon gradient accents for a modern tech feel.
